@@ -75,3 +75,7 @@ Suggested after the Home, director, info, phone and tablet mockups were in place
 9. Sanity visual editing for per-film size and treatment.
 
 Left out on purpose: 3D, particles, AI features.
+
+## Type (decided on the mockup)
+
+Free pairing chosen from six shown on the "Type, six pairings" board: Hanken Grotesk for names, labels and menu; EB Garamond (regular) for descriptions, intro lines and bios, set about 2px larger than the sans labels so they read the same size. Licensed faces remain a later option.
