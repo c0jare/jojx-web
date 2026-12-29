@@ -59,3 +59,19 @@ Visitors arrive from a link in an email, a treatment, or a rep's follow-up. They
 3. Credit the director every time a film appears.
 4. Black and white everywhere except the films.
 5. Nothing borrowed from movie-prop imagery.
+
+## Parked upgrades (agreed to revisit later)
+
+Suggested after the Home, director, info, phone and tablet mockups were in place. Not built yet.
+
+1. Player opening with GSAP Flip: the clicked frame grows from its own spot into the player and returns on close. Tidy the player layout at the same time (brand smaller, description in a readable left-aligned column), and add previous / next.
+2. View Transitions between pages: the still hovered in the directors list becomes that director's cover; same idea from Home into a director page.
+3. Directors list as a showpiece: larger names across two columns, hovered director's cover filling the screen behind and crossfading.
+4. Real motion in frames: silent loops in place of stills, loaded only near the viewport (real build).
+5. Weighted scroll with GSAP ScrollSmoother (real build).
+6. Blurred colour placeholders from Sanity that sharpen into each still (real build).
+7. Licensed typefaces. Starting suggestion: Söhne with Tiempos Text (Klim).
+8. Copy: replace the statement "Commercials and branded films." with the info page line "Small by choice. We like being close to the work."
+9. Sanity visual editing for per-film size and treatment.
+
+Left out on purpose: 3D, particles, AI features.
