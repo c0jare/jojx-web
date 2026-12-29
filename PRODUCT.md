@@ -62,7 +62,7 @@ Visitors arrive from a link in an email, a treatment, or a rep's follow-up. They
 
 ## Parked upgrades (agreed to revisit later)
 
-Suggested after the Home, director, info, phone and tablet mockups were in place. Not built yet.
+Suggested after the Home, director, info, phone and tablet mockups were in place. Items 1 to 3 are now built into the desktop Home mockup (Flip player with Previous and Next, view transitions carrying the director's name between the list and the director page, two-column Directors list over the hovered cover). Phone and tablet don't have them yet. The rest are not built.
 
 1. Player opening with GSAP Flip: the clicked frame grows from its own spot into the player and returns on close. Tidy the player layout at the same time (brand smaller, description in a readable left-aligned column), and add previous / next.
 2. View Transitions between pages: the still hovered in the directors list becomes that director's cover; same idea from Home into a director page.
